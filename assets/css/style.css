@@ -18,8 +18,15 @@ body {
   font-size: 1.15rem;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
+main {
+  flex: 1;
+  width: 100%;
+}
 .container {
   max-width: 680px;
   margin: 0 auto;
@@ -214,10 +221,11 @@ header {
 /* Footer */
 footer {
   margin-top: 72px;
-  padding: 28px 0;
-  border-top: 1px solid var(--border);
+  padding: 32px 0;
+  background-color: #efe8d8;
+  border-top: 1px solid #dfd6c3;
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: 0.85rem;
-  color: var(--muted);
+  color: #575049;
   text-align: center;
 }
