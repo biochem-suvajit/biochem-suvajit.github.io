@@ -229,3 +229,9 @@ footer {
   color: #575049;
   text-align: center;
 }
+/* MathJax Mobile Scrolling */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 6px 0;
+}
