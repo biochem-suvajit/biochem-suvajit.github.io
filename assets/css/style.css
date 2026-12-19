@@ -244,3 +244,56 @@ mjx-container[display="true"] {
   overflow-y: hidden;
   padding: 6px 0;
 }
+
+/* Responsive About Profile Header */
+.about-profile {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-photo {
+  width: 148px;
+  height: 148px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid #efe8d8;
+  box-shadow: 0 4px 14px rgba(28, 25, 23, 0.08);
+}
+
+.about-profile-text h1 {
+  font-size: 2.35rem;
+  line-height: 1.2;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.02em;
+}
+
+.about-profile-text .subtitle {
+  font-size: 1.15rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Mobile Layout (Phones & Narrow Windows) */
+@media (max-width: 540px) {
+  .about-profile {
+    flex-direction: column;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .about-photo {
+    width: 124px;
+    height: 124px;
+  }
+
+  .about-profile-text h1 {
+    font-size: 2rem;
+  }
+}
