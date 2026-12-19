@@ -8,7 +8,7 @@ permalink: /about/
   <img class="about-photo" src="{{ '/assets/images/profile.jpeg' | relative_url }}" alt="Suvajit Chakraborty">
   <div class="about-profile-text">
     <h1>About</h1>
-    <p class="subtitle">Biochemistry undergraduate, mechanistic thinker, and scientific illustrator.</p>
+    <p class="subtitle">A small Introduction to my humble self.</p>
   </div>
 </div>
 
